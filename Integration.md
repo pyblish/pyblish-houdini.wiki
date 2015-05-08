@@ -47,6 +47,6 @@ pyblish_houdini.show()
 
 ### Persistence
 
-Coming soon
+Coming soon, see [here](https://github.com/pyblish/pyblish-houdini/pull/1#issuecomment-100195658).
 
 <Milan, could you fill this in? Use this for reference: https://github.com/pyblish/pyblish-maya/wiki/Integration>
